@@ -141,7 +141,7 @@ NC | NoConnection
 
 Pinout: 
 
-![Ram Pinout](/images/ram-pinout.png "Ram Pinout")
+![Ram Pinout](./images/ram-pinout.png)
 
 ---
 # Memory Map
