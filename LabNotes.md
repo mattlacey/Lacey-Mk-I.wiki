@@ -323,27 +323,27 @@ U3 - High
 0000001A  60EC                      18              bra.s   $0008
 ```
 
-![](laceysnr.com/content/images/2017/09/DataWhat.PNG)
-![](laceysnr.com/content/images/2017/09/Rom-RAM.PNG)
+![](/images/2017/09/DataWhat.PNG)
+![](/images/2017/09/Rom-RAM.PNG)
 
 Reading from RAM?
-![](laceysnr.com/content/images/2017/09/RAM_Read.PNG)
+![](/images/2017/09/RAM_Read.PNG)
 
 
 
 A20 goes low before A19, even though 19 should be correct.
 
 Rom After Flashing (Upper, Lower)
-![](laceysnr.com/content/images/2017/09/ROM_Upper.PNG)
-![](laceysnr.com/content/images/2017/09/ROM_Lower_After.PNG)
+![](/images/2017/09/ROM_Upper.PNG)
+![](/images/2017/09/ROM_Lower_After.PNG)
 
 
 Address bus:
 
-![](laceysnr.com/content/images/2017/09/AddressBus.PNG)
+![](/images/2017/09/AddressBus.PNG)
 
 Working! Loop around!
-![](laceysnr.com/content/images/2017/09/LoopAround.PNG)
+![](/images/2017/09/LoopAround.PNG)
 
 # MC68681P - DUART
 
@@ -351,7 +351,7 @@ https://learn.sparkfun.com/tutorials/terminal-basics/all
 http://www.auselectronicsdirect.com.au/arduino-usb-to-6-pin-ttl-serial-converter-module?gclid=EAIaIQobChMI9JDo1O7l1QIVyFe9Ch0yBQcBEAYYASABEgIItvD_BwE
 http://www.ti.com/product/TUSB3410
 
-![](laceysnr.com/content/images/2017/09/68681.PNG)
+![](/images/2017/09/68681.PNG)
 
 ```
 // DUART is mapped at F00000 
