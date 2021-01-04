@@ -45,10 +45,10 @@ HALT# and RESET# must be asserted for a minimum of 100ms.
 HALT# and RESET# must be asserted for 10 clock cycles
 
 # Signal Table
-![Signals](./images/signals.png )
+![Signals](./images/signals.png)
 
 # Pinout
-![Pinout](./images/pinout.png )
+![Pinout](./images/pinout.png)
 
 
 
@@ -254,7 +254,7 @@ WU OR(UDS, RW)
 
 ## Pin Out
 
-![Eeprom Pinout](./images/eeprom-pinout.png )
+![Eeprom Pinout](./images/eeprom-pinout.png)
 
 #### Byte Read
 The AT28C256 is accessed like a Static RAM. When CE and OE are low and WE is high, the
@@ -270,15 +270,15 @@ Find Me
 
 ## NOR - 7402
 
-![7402 Nor](./images/7402-nor.png )
+![7402 Nor](./images/7402-nor.png)
 
 ## NOT - 7404
 
-![Sn 74 Hc 04 N](./images/sn-74-hc-04-n.png )
+![Sn 74 Hc 04 N](./images/sn-74-hc-04-n.png)
 
 ## OR - 7432
 
-![Sn 74 Hct 32 N](./images/sn-74-hct-32-n.png )
+![Sn 74 Hct 32 N](./images/sn-74-hct-32-n.png)
 
 AND - 7408
 
